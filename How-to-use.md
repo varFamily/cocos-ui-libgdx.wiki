@@ -15,3 +15,16 @@
 
         Group group = editor.createGroup();
         stage.addActor(group);
+
+###2.获取控件
+      Actor login = editer.findActor("login");//根据控件名字查找
+
+### 3.添加监听
+     login.addListener(new ClickListener() {
+			@Override
+			public void clicked(InputEvent event, float x, float y) {
+
+				System.out.println("click LOGIN");
+				super.clicked(event, x, y);
+			}
+		});
