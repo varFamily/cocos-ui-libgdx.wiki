@@ -4,12 +4,13 @@
 ![](https://github.com/tianqiujie/cocostudio-ui-for-libgdx/blob/master/docs/screenshut_3.png)
 
 ###1.创建
-
-      FileHandle defaultFont = Gdx.files
-            .internal("demo/FangZhengZhunYuan_GBK.TTF");
+      //如果使用textureAltas,那么就传入
+      //TextureAtlas gui = new TextureAtlas(Gdx.files.internal("ui/gui.txt"));
+      
+      FileHandle defaultFont = Gdx.files.internal("demo/FangZhengZhunYuan_GBK.TTF");
 
         CocoStudioUIEditor editor = new CocoStudioUIEditor(
-            Gdx.files.internal("MainScene.json"), null, null, defaultFont,
+            Gdx.files.internal("MainScene.json"), /*如果是textureAltas，这个地方就填入 gui*/null, null, defaultFont,
             null);
 
         Group group = editor.createGroup();
