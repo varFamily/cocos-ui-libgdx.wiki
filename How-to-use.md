@@ -5,7 +5,7 @@
 
 ###1.创建
 
-   FileHandle defaultFont = Gdx.files
+      FileHandle defaultFont = Gdx.files
             .internal("demo/FangZhengZhunYuan_GBK.TTF");
 
         CocoStudioUIEditor editor = new CocoStudioUIEditor(
